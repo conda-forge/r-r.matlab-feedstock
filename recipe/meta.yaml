@@ -3,7 +3,7 @@
 
 package:
   name: r-r.matlab
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 29af23200fdddb21670e45516fa148f1b522efd453b05e9aef5410e1e60c4d1d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
