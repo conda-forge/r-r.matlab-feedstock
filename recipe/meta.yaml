@@ -1,18 +1,18 @@
-{% set version = "3.8.0" %}
+{% set version = "3.8.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-r.matlab
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/R.matlab_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/R.matlab/R.matlab_{{ version }}.tar.gz
-  sha256: 29af23200fdddb21670e45516fa148f1b522efd453b05e9aef5410e1e60c4d1d
+  sha256: 4bebb8beafd29f4237ddb23e38ac568fe208b86a8209291b782e11ffcf63469d
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
